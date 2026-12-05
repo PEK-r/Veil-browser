@@ -1,0 +1,3 @@
+src/com/nai/veil/MainActivity.java
+src/com/nai/veil/GlassBlurProcessor.java
+build/classes/com/nai/veil/R.java
