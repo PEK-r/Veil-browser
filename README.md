@@ -1,4 +1,7 @@
-# Veil
+<p align="center">
+<img src="Screenshot/ic_veil_logo.svg" alt="Veil Logo" width="180" />
+</p>
+VeilVeil
 
 Lightweight, minimalist Android web browser engineered for direct command-line compilation and native mobile execution without heavy Gradle build overhead.
 
