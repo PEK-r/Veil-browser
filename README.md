@@ -16,8 +16,8 @@ Lightweight, minimalist Android web browser engineered for direct command-line c
 - **Unified Pill Bar:** Combines URL entry and search input into a clean pill-shaped bar defaulting to `lite.duckduckgo.com`.
 - **Translucent & Glow Controls:** Pairs bottom glow navigation controls with a translucent floating menu to keep viewport focus on web content.
 
-<p align="center">
-  <img src="screenshot/veil-ui-1.jpg" alt="veil ui" width="200"/>
+<p align="left">
+  <img src="Screenshot/Veil-ui-1.jpg" alt="veil ui" width="200"/>
 </p>
 
 ### Custom Vector Identity
