@@ -23,9 +23,6 @@ Lightweight, minimalist Android web browser engineered for direct command-line c
   <img src="Screenshot/Veil-ui-1.jpg" alt="veil ui" width="200"/>
 </p>
 
-### Custom Vector Identity
-- **Mist & Ring Motif (`res/drawable/ic_veil_logo.xml`):** Vector drawable featuring an outer ring and a centered rounded-zigzag mist line spaced clear of the inner ring boundary.
-
 ### Manifest & Runtime Configuration
 - **GPU Acceleration:** Enables `android:hardwareAccelerated="true"` for responsive `WebView` rendering, visual effects, and animations.
 - **Activity & Intent HandlingHandlingigures `MainActivity` with `android:launchMode="singleTask"`, `configChanges` handling for orientation/screen/layout updates, and `VIEW` intent filters supporting `http`, `https`, and `about` schemes.
