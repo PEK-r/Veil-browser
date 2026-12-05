@@ -16,12 +16,16 @@ Lightweight, minimalist Android web browser engineered for direct command-line c
 - **Unified Pill Bar:** Combines URL entry and search input into a clean pill-shaped bar defaulting to `lite.duckduckgo.com`.
 - **Translucent & Glow Controls:** Pairs bottom glow navigation controls with a translucent floating menu to keep viewport focus on web content.
 
+<p align="center">
+  <img src="screenshot/veil-ui-1.jpg" alt="veil ui" width="200"/>
+</p>
+
 ### Custom Vector Identity
 - **Mist & Ring Motif (`res/drawable/ic_veil_logo.xml`):** Vector drawable featuring an outer ring and a centered rounded-zigzag mist line spaced clear of the inner ring boundary.
 
 ### Manifest & Runtime Configuration
 - **GPU Acceleration:** Enables `android:hardwareAccelerated="true"` for responsive `WebView` rendering, visual effects, and animations.
-- **Activity & Intent Handling:** Configures `MainActivity` with `android:launchMode="singleTask"`, `configChanges` handling for orientation/screen/layout updates, and `VIEW` intent filters supporting `http`, `https`, and `about` schemes.
+- **Activity & Intent HandlingHandlingigures `MainActivity` with `android:launchMode="singleTask"`, `configChanges` handling for orientation/screen/layout updates, and `VIEW` intent filters supporting `http`, `https`, and `about` schemes.
 - **Permissions:** Declares `INTERNET`, `ACCESS_NETWORK_STATE`, `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`, `CAMERA`, `RECORD_AUDIO`, and `WRITE_EXTERNAL_STORAGE` (`android:maxSdkVersion="28"`).
 
 ## Project Structure
